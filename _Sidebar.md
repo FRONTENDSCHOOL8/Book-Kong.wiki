@@ -14,7 +14,6 @@
 </div>
 </details>
 
-<br>
 
 ## 📌 Convention
 <details>
@@ -28,7 +27,6 @@
 </div>
 </details>
 
-<br>
 
 ## 🎯 주간 회고
 
