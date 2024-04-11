@@ -1,4 +1,4 @@
-### Commit Convention <br>
+# Commit Convention
 
 |제목|내용|
 |------|---|
