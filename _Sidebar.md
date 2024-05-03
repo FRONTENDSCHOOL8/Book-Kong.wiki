@@ -64,7 +64,6 @@
 - [[🚩 WEEK 2|🚩 WEEK 2]]
 - [[🚩 WEEK 3|🚩 WEEK 3]]
 - [[🚩 WEEK 4|🚩 WEEK 4]]
-- [[🚩 WEEK 5|🚩 WEEK 5]]
 
 </div>
 </details>
@@ -77,7 +76,6 @@
 - [[✍️ WEEK 2|✍️ WEEK 2]]
 - [[✍️ WEEK 3|✍️ WEEK 3]]
 - [[✍️ WEEK 4|✍️ WEEK 4]]
-- [[✍️ WEEK 5|✍️ WEEK 5]]
 
 </div>
 </details>
