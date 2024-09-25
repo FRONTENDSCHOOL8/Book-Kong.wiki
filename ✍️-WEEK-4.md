@@ -85,7 +85,7 @@
 <details>
   <summary>최예은</summary>
 
-  - 피드 상세 페이지 마크업
+  여기에 내용 작성.
 
 </details>
 
@@ -129,7 +129,9 @@
 
 <details>
   <summary>최예은</summary>
-  여기에 작성 하십쇼
+
+  - 피드 상세 페이지 마크업
+
 </details>
 
 <details>
