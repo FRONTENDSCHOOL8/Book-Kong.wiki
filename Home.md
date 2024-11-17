@@ -1,80 +1,65 @@
-# IN Ground 👩‍💻👨‍💻
+# 🏠 Outline
 
-## ✨IN Ground 소개
+## 📖 프로젝트 기본 정보
 
-<details>
-<summary>🎙️Introduce</summary>
-<div markdown="1">
+- [📍 프로젝트 소개 및 목표](📍-프로젝트-소개-및-목표)
 
-- [[🎤 팀원 소개|🎤-팀원-소개]]
-- [[📜 진행 상황|📜-진행-상황]]
-- [[📍 프로젝트 소개 및 목표|📍-프로젝트-소개-및-목표]]
-- [[🛡️ 프로젝트 운영 방침|🛡️-프로젝트-운영-방침]]
+- [🎤 팀원 소개](🎤-팀원-소개)
 
-</div>
-</details>
+- [🛡️ 프로젝트 운영 방침](🛡️-프로젝트-운영-방침)
 
+- [📜 진행 상황](📜-진행-상황)
 
-## 📌 Convention
-<details>
-<summary>📌 Convention</summary>
-<div markdown="1">
+<br />
 
-- [[🧡 Commit Convention|🧡-Commit-Convention]]
-- [[💛 PR Convention|💛-PR-Convention]]
-- [[💚 Coding Convention|💚-Coding-Convention]]
+## ⚙️ Scrum Process 기반 회의 내용
 
-</div>
-</details>
+### Daily Scrum
 
+- 파일 형식 : `📰-YYYY-MM-DD.md`
 
-## 🎯 Progress
+- 예시 : [📰 4월 15일 회의](📰-4월-15일)
 
-<details>
-<summary>📅 데일리 스크럼</summary>
-<div markdown="1">
+- 내용 : Daily Scrum에서 공유한 작업 진행 상황, 작업 계획, 발생한 이슈 기재
 
-- [[📰 4월 15일|📰 4월 15일]]
-- [[📰 4월 17일|📰 4월 17일]]
-- [[📰 4월 18일|📰 4월 18일]]
-- [[📰 4월 19일|📰 4월 19일]]
-- [[📰 4월 22일|📰 4월 22일]]
-- [[📰 4월 23일|📰 4월 23일]]
-- [[📰 4월 24일|📰 4월 24일]]
-- [[📰 4월 25일|📰 4월 25일]]
-- [[📰 4월 26일|📰 4월 26일]]
-- [[📰 4월 29일|📰 4월 29일]]
-- [[📰 4월 30일|📰 4월 30일]]
-- [[📰 5월 2일|📰 5월 2일]]
-- [[📰 5월 3일|📰 5월 3일]]
-- [[📰 5월 7일|📰 5월 7일]]
-- [[📰 5월 8일|📰 5월 8일]]
-- [[📰 5월 9일|📰 5월 9일]]
-- [[📰 5월 10일|📰 5월 10일]]
+<br />
 
-</div>
-</details>
+### Sprint 계획 회의
 
-<details>
-<summary>🧑‍💻 주간 스프린트 회의</summary>
-<div markdown="1">
+- 파일 형식 : `🚩-WEEK-${number}.md`
 
-- [[🚩 WEEK 1|🚩 WEEK 1]]
-- [[🚩 WEEK 2|🚩 WEEK 2]]
-- [[🚩 WEEK 3|🚩 WEEK 3]]
-- [[🚩 WEEK 4|🚩 WEEK 4]]
+- 예시 : [🚩 WEEK-1 계획](🚩-WEEK-1)
 
-</div>
-</details>
+- 내용 : 각 Sprint의 백로그 및 이슈 해결 방안 외
 
-<details>
-<summary>🦹 주간 스프린트 회고</summary>
-<div markdown="1">
+<br />
 
-- [[✍️ WEEK 1|✍️ WEEK 1]]
-- [[✍️ WEEK 2|✍️ WEEK 2]]
-- [[✍️ WEEK 3|✍️ WEEK 3]]
-- [[✍️ WEEK 4|✍️ WEEK 4]]
+### Sprint 회고
 
-</div>
-</details>
+- 파일 형식 : `✍️-WEEK-${number}.md`
+
+- 예시 : [✍️ WEEK-1 회고](✍️-WEEK-1)
+
+- 내용 : Sprint backlog 달성 현황 및 개인 회고 ( 배운 점, 아쉬운 점 ), 팀 회고 내용 기재
+
+<br />
+
+## 🛠️ Convention
+
+### Coding Convention
+
+- [💚 Coding Convention](💚-Coding-Convention)
+
+<br />
+
+### Commit Convention
+
+- [🧡 Commit Convention](🧡-Commit-Convention)
+
+<br />
+
+### PR Convention
+
+- [💛 PR Convention](💛-PR-Convention)
+
+<br />
